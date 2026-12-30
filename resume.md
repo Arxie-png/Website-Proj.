@@ -2,67 +2,47 @@
 
 Computer Science Student | Aspiring Software Engineer
 
-Email: morris.n.simon@gmail.com  
-Phone: 901-216-2929
+Knoxville, TN | morris.n.simon@gmail.com | (901) 216-2929 | [LinkedIn](https://www.linkedin.com/in/simon-morris-4237a4299/) | [GitHub](https://github.com/Arxie-png)
 
 ## Education
 
-**University of Tennessee Knoxville**  
-Bachelor of Science in Computer Science  
-Sophomore | GPA: 3.29  
-Expected graduation: 2029  
-Current coursework: Data Structures, Computer Organization
-
-## Experience
-
-**Oven Runner — Memphis Pizza Cafe | June 2023–Present**
-
-- Coordinated communication among kitchen staff, servers, managers, and customers to keep service moving.
-- Corrected kitchen and server order errors while maintaining a positive customer experience.
-- Tracked order progress and handoffs to support timely delivery.
-- Managed priorities during shifts with about $4,000 in sales on an average night and up to $9,000 on busy nights.
-
-**Kitchen Staff — Mellow Mushroom | February 2026–Present**
-
-- Balanced multiple tasks and priorities in a fast-paced kitchen.
-- Used time management and multitasking to support an organized service flow.
-- Corrected mistakes promptly while staying composed and focused under pressure.
+**University of Tennessee**  
+B.S. in Computer Science | Expected May 2029  
+GPA: 3.29  
+Relevant coursework: Data Structures and Algorithms (in progress)
 
 ## Projects
 
-**Sensor-Controlled Light Sculpture | Arduino, C++**
+**Home Page — Personal Fitness Dashboard** | Node.js, JavaScript, React, TypeScript, Docker, Google Cloud | [GitHub](https://github.com/Arxie-png/home-page)
 
-- Designed and assembled a breadboard circuit for an interactive light sculpture.
-- Programmed an Arduino in C++ to vary light-flicker speed based on distance-sensor readings from a nearby object or hand.
+- Built a Node.js web server that pulls daily step and sleep data from the Google Health REST API, using OAuth 2.0 with refresh tokens so the user signs in only once.
+- Protected personal health data with a password login and HMAC-signed session cookies set to HttpOnly, Secure and SameSite=Strict.
+- Designed a minimal home-screen dashboard with progress rings, up to 10 editable website shortcuts with automatically loaded logos, and custom themes saved in browser storage.
+- Prototyped the redesign in React and TypeScript and packaged the app in Docker for deployment on Google Cloud.
 
-**Personal Portfolio Website | HTML, CSS, AI-Assisted Development**
+**Wormhole Light Sculpture** | C++, Arduino, 3D printing
 
-- Maintain a personal website with profile and resume pages using HTML and CSS.
-- Review and test AI-assisted code updates while developing foundational knowledge of web development.
+- Designed and 3D-printed a sculpture that uses sensors and LEDs to depict a wormhole.
+- Wired the sensor and LED circuit and programmed the Arduino microcontroller in C++ to turn real-time sensor input into LED animations.
 
-**Browser Homepage Data Dashboard | JavaScript, HTML, CSS, Google Health API, Google Cloud Platform**
+## Awards
 
-- Developed a browser homepage that displays weather and wearable tracker data in an easy-to-read format.
-- Used the Google Health API and Google Cloud Platform hosting to access collected data from anywhere.
-- Used AI assistance while working with JavaScript to communicate with the Google Health API, parse data, and present it clearly.
-- Built foundational knowledge of the JavaScript code and the data flow between the API and the homepage.
+**3rd Place, Software & Tools | VolHacks VI** | November 2026
+
+## Experience
+
+**Kitchen Staff | Mellow Mushroom** | Knoxville, TN | February 2026–Present
+
+- Work every kitchen station and move between them as orders demand during busy service.
+- Coordinate with front-of-house and kitchen staff to keep tickets accurate and on time.
+
+**Oven Runner | Memphis Pizza Cafe** | Memphis, TN | March 2023–Present
+
+- Cooked and finished every hot dish leaving the kitchen, acting as the final quality check before plates went out.
+- Managed oven timing across many orders at once during peak rushes.
 
 ## Skills
 
-**Programming:** C++  
-**Web technologies:** HTML, CSS, JavaScript  
-**APIs and cloud:** Google Health API, Google Cloud Platform  
-**Development tools:** Git, VS Code, GitHub Copilot  
-**Development environment:** Linux  
-**Professional:** Time management, multitasking, customer service, problem solving, working under pressure
-
-## Activities
-
-**volHack**
-
-Software-focused club centered on growing a developer community through collaboration, hackathons, and workshops.
-
-## Summary
-
-Computer Science sophomore (GPA 3.29) focused on C++ and practical software development, with experience in
-customer service, time management, and problem-solving under pressure.
+- **Languages:** C++, Python, SQL, HTML/CSS
+- **Tools and platforms:** Git/GitHub, Docker, Google Cloud, Arduino, REST APIs, OAuth 2.0
+- **Concepts:** Data Structures and Algorithms, Object-Oriented Programming, Embedded Systems, Web Development, Authentication and Security, Version Control
