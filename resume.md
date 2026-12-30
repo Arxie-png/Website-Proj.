@@ -9,7 +9,7 @@ Phone: 901-216-2929
 
 **University of Tennessee Knoxville**  
 Bachelor of Science in Computer Science  
-Sophomore | GPA: 3.13  
+Sophomore | GPA: 3.29  
 Expected graduation: 2029  
 Current coursework: Data Structures, Computer Organization
 
@@ -64,5 +64,5 @@ Software-focused club centered on growing a developer community through collabor
 
 ## Summary
 
-Computer Science sophomore (GPA 3.13) focused on C++ and practical software development, with experience in
+Computer Science sophomore (GPA 3.29) focused on C++ and practical software development, with experience in
 customer service, time management, and problem-solving under pressure.
